@@ -1,8 +1,22 @@
-import { createRouter, createWebHistory } from 'vue-router'
+import { createRouter, createWebHistory } from "vue-router";
+import DashboardOrdersPageCreator from "@/templates/dashboard/orders/creators/DashboardOrdersPageCreator.vue";
+
+const routes = [
+  {
+    path: "/",
+    redirect: "/dashboard/orders/creator",
+  },
+  {
+    path: "/dashboard/orders/creator",
+    name: "DashboardOrdersPageCreator",
+    component: DashboardOrdersPageCreator,
+  },
+  // other routes...
+];
 
 const router = createRouter({
-  history: createWebHistory(import.meta.env.BASE_URL),
-  routes: [],
-})
+  history: createWebHistory(),
+  routes,
+});
 
-export default router
+export default router;

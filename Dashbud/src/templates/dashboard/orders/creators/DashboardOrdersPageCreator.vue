@@ -9,5 +9,5 @@
 
 <script setup lang="ts">
 import { DashboardWrapper } from '@/templates/dashboard/Dashboard.js'
-import DashboardOrdersPageContent from './DashboardOrdersPageContent.vue'
+import DashboardOrdersPageContentCreator from './DashboardOrdersPageContentCreator.vue'
 </script>
