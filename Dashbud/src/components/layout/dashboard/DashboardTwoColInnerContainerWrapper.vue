@@ -1,4 +1,13 @@
 <template>
+  <div class="two-col-inner bg-white p-6 rounded-lg shadow">
+    <slot />
+  </div>
+</template>
+
+<script setup lang="ts"></script>
+
+
+<!-- <template>
   <div :class="['inner-container', customClass]">
     <slot />
   </div>
@@ -21,4 +30,6 @@ const props = defineProps({
   background-color: #f7fafc; /* light gray background */
   border: 1px solid #e2e8f0; /* light border */
 }
-</style>
+</style> -->
+
+

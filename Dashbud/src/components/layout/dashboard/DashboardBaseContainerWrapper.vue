@@ -1,9 +1,7 @@
 <template>
-  <div class="p-4 bg-gray-50 min-h-screen">
+  <div class="base-container max-w-7xl mx-auto px-4">
     <slot />
   </div>
 </template>
 
-<script setup lang="ts">
-// No props needed for a simple layout wrapper
-</script>
+<script setup lang="ts"></script>

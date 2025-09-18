@@ -15,5 +15,5 @@
 
 <script setup lang="ts">
 import DashboardMobileHeaderPart from '@/components/layout/dashboard/DashboardMobileHeaderPart.vue'
-import DashboardDesktopHeaderPart from '@/components/layout/dashboard/DashboardDesktopHeaderContainerWrapper.vue'
+import DashboardDesktopHeaderPart from '@/components/layout/dashboard/DashboardDesktopHeaderPart.vue'
 </script>
